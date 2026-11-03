@@ -1,0 +1,118 @@
+[
+  {
+    "route": "/",
+    "file": "pages/00-home.html",
+    "title": "IMDC",
+    "images": [
+      "https://imdc.us/wp-content/themes/xcare/images/logo.svg",
+      "https://imdc.us/wp-content/uploads/2025/11/imdc-logo-dark.png",
+      "https://imdc.us/wp-content/uploads/2025/11/imgi_19_aetna-logo.png",
+      "https://imdc.us/wp-content/uploads/2025/11/imgi_21_humana-logo.png",
+      "https://imdc.us/wp-content/uploads/2025/11/imgi_22_tricare.png",
+      "https://imdc.us/wp-content/uploads/2025/11/imgi_24_oscar.png",
+      "https://imdc.us/wp-content/uploads/2025/11/imgi_25_well_point.png",
+      "https://imdc.us/wp-content/uploads/2025/11/imgi_26_first_health.png",
+      "https://xcare-demo.pbminfotech.com/datasite/wp-content/uploads/sites/7/2024/01/tab-img-01.jpg"
+    ]
+  },
+  {
+    "route": "/about-us/",
+    "file": "pages/01-about-us.html",
+    "title": "About Us \u2013 IMDC",
+    "images": [
+      "https://imdc.us/wp-content/themes/xcare/images/logo.svg",
+      "https://imdc.us/wp-content/uploads/2024/01/elementor/thumbs/team-img-rf12015oufdjsmloy0b063mq34euitt6xm5bzq9kno.jpg",
+      "https://imdc.us/wp-content/uploads/2024/01/team-img-100x100.jpg",
+      "https://imdc.us/wp-content/uploads/2024/01/team-img-150x150.jpg",
+      "https://imdc.us/wp-content/uploads/2024/01/team-img-300x300.jpg",
+      "https://imdc.us/wp-content/uploads/2024/01/team-img-400x400.jpg",
+      "https://imdc.us/wp-content/uploads/2024/01/team-img-600x600.jpg",
+      "https://imdc.us/wp-content/uploads/2024/01/team-img-630x630.jpg",
+      "https://imdc.us/wp-content/uploads/2024/01/team-img-768x768.jpg",
+      "https://imdc.us/wp-content/uploads/2024/01/team-img-770x770.jpg",
+      "https://imdc.us/wp-content/uploads/2024/01/team-img.jpg",
+      "https://imdc.us/wp-content/uploads/2025/11/imdc-logo-dark.png",
+      "https://imdc.us/wp-content/uploads/2025/11/imgi_19_aetna-logo.png",
+      "https://imdc.us/wp-content/uploads/2025/11/imgi_21_humana-logo.png",
+      "https://imdc.us/wp-content/uploads/2025/11/imgi_22_tricare.png",
+      "https://imdc.us/wp-content/uploads/2025/11/imgi_24_oscar.png",
+      "https://imdc.us/wp-content/uploads/2025/11/imgi_25_well_point.png",
+      "https://imdc.us/wp-content/uploads/2025/11/imgi_26_first_health.png",
+      "https://imdc.us/wp-content/uploads/2025/12/WhatsApp-Image-2025-12-16-at-11.10.54-PM-143x300.jpeg",
+      "https://imdc.us/wp-content/uploads/2025/12/WhatsApp-Image-2025-12-16-at-11.10.54-PM-486x1024.jpeg",
+      "https://imdc.us/wp-content/uploads/2025/12/WhatsApp-Image-2025-12-16-at-11.10.54-PM-730x1536.jpeg",
+      "https://imdc.us/wp-content/uploads/2025/12/WhatsApp-Image-2025-12-16-at-11.10.54-PM.jpeg",
+      "https://xcare-demo.pbminfotech.com/datasite/wp-content/uploads/sites/7/2024/01/tab-img-01.jpg"
+    ]
+  },
+  {
+    "route": "/contact-us/",
+    "file": "pages/02-contact-us.html",
+    "title": "Contact Us \u2013 IMDC",
+    "images": [
+      "https://imdc.us/wp-content/themes/xcare/images/logo.svg",
+      "https://imdc.us/wp-content/uploads/2023/08/igel_leistungen-770x974.jpg",
+      "https://imdc.us/wp-content/uploads/2025/11/imdc-logo-dark.png",
+      "https://imdc.us/wp-content/uploads/2025/11/imgi_19_aetna-logo.png",
+      "https://imdc.us/wp-content/uploads/2025/11/imgi_21_humana-logo.png",
+      "https://imdc.us/wp-content/uploads/2025/11/imgi_22_tricare.png",
+      "https://imdc.us/wp-content/uploads/2025/11/imgi_24_oscar.png",
+      "https://imdc.us/wp-content/uploads/2025/11/imgi_25_well_point.png",
+      "https://imdc.us/wp-content/uploads/2025/11/imgi_26_first_health.png"
+    ]
+  },
+  {
+    "route": "/services/medical-billing-services/",
+    "file": "pages/03-services-medical-billing-services.html",
+    "title": "Billing Services \u2013 IMDC",
+    "images": [
+      "https://imdc.us/wp-content/themes/xcare/images/logo.svg",
+      "https://imdc.us/wp-content/uploads/2025/11/imdc-logo-dark.png"
+    ]
+  },
+  {
+    "route": "/services/claim-management-services/",
+    "file": "pages/04-services-claim-management-services.html",
+    "title": "Claim Management \u2013 IMDC",
+    "images": [
+      "https://imdc.us/wp-content/themes/xcare/images/logo.svg",
+      "https://imdc.us/wp-content/uploads/2025/11/imdc-logo-dark.png"
+    ]
+  },
+  {
+    "route": "/services/medical-coding-service/",
+    "file": "pages/05-services-medical-coding-service.html",
+    "title": "Coding Services \u2013 IMDC",
+    "images": [
+      "https://imdc.us/wp-content/themes/xcare/images/logo.svg",
+      "https://imdc.us/wp-content/uploads/2025/11/imdc-logo-dark.png"
+    ]
+  },
+  {
+    "route": "/services/physician-credentialing-services/",
+    "file": "pages/06-services-physician-credentialing-services.html",
+    "title": "Credential Services \u2013 IMDC",
+    "images": [
+      "https://imdc.us/wp-content/themes/xcare/images/logo.svg",
+      "https://imdc.us/wp-content/uploads/2025/11/imdc-logo-dark.png"
+    ]
+  },
+  {
+    "route": "/services/prior-authorization-services/",
+    "file": "pages/07-services-prior-authorization-services.html",
+    "title": "Authorization Services \u2013 IMDC",
+    "images": [
+      "https://imdc.us/wp-content/themes/xcare/images/logo.svg",
+      "https://imdc.us/wp-content/uploads/2025/11/imdc-logo-dark.png"
+    ]
+  },
+  {
+    "route": "/services/virtual-patient-support/",
+    "file": "pages/08-services-virtual-patient-support.html",
+    "title": "Patient Support \u2013 IMDC",
+    "images": [
+      "https://imdc.us/wp-content/themes/xcare/images/logo.svg",
+      "https://imdc.us/wp-content/uploads/2025/11/imdc-logo-dark.png"
+    ]
+  }
+]
